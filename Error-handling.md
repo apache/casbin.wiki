@@ -1,5 +1,3 @@
-# Error handling
-
 Error or panic may happen when you use Casbin for reasons like:
 
 1. Invalid syntax in model file (.conf).

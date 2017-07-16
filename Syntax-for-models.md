@@ -1,5 +1,3 @@
-# Access control models in Casbin
-
 ## Table of Contents
 
 - [Request definition](#request-definition)

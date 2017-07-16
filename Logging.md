@@ -1,5 +1,3 @@
-# Logging
-
 Casbin uses the built-in ``log`` to print logs to console like:
 
 ```log
