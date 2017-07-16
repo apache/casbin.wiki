@@ -1,1 +1,1 @@
-Welcome to the Casbin wiki!
+This is the documentation of Casbin.
