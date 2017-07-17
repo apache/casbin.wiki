@@ -4,6 +4,16 @@
 
 - [[Request definition]]
 
+- [[Policy definition]]
+
+- [[Policy effect]]
+
+- [[Matchers]]
+
+- [[Role definition]]
+
+- [[Role definition with domains/tenants]]
+
 ### Persistence
 
 - [[Policy persistence]]
