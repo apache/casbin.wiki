@@ -11,17 +11,6 @@
 
 A model CONF should have at least four sections: ``[request_definition], [policy_definition], [policy_effect], [matchers]``. If the model uses RBAC, it should also add ``[role_definition]``. The comments start with ``#``.
 
-## Request definition
-
-``[request_definition]`` is the definition for the access request. It defines the arguments in ``e.Enforce(...)`` function.
-
-```ini
-[request_definition]
-r = sub, obj, act
-```
-
-``sub, obj, act`` represents the classic triple: accessing entity (Subject), accessed resource (Object) and the access method (Action). However, you can customize your own request form, like ``sub, act`` if you don't need to specify an particular resource, or ``sub, sub2, obj, act`` if you somehow have two accessing entities.
-
 ## Policy definition
 
 ``[policy_definition]`` is the definition for the policy. It defines the meaning of the policy. For example, we have the following model:
