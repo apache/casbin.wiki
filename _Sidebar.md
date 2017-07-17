@@ -1,8 +1,6 @@
 ## Pages
 
-### Syntax for models
-
-- [[Syntax for models]]
+### [[Syntax for models]]
 
 ### Persistence
 
