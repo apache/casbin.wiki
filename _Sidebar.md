@@ -1,17 +1,17 @@
-# Pages
+## Pages
 
-## Syntax for models
+### Syntax for models
 
-[[Syntax for models]]
+- [[Syntax for models]]
 
-## Persistence
+### Persistence
 
-[[Policy persistence]]
+- [[Policy persistence]]
 
-[[Remove dependency on files]]
+- [[Remove dependency on files]]
 
-## Maintain
+### Maintain
 
-[[Logging]]
+- [[Logging]]
 
-[[Error handling]]
+- [[Error handling]]
