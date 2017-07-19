@@ -7,6 +7,9 @@
 - [[Matchers]]
 - [[Role definition]]
 - [[Role definition with domains/tenants]]
+### [[Policy management]]
+- [Management API](https://github.com/casbin/casbin/blob/master/management_api.go)
+- [RBAC API](https://github.com/casbin/casbin/blob/master/rbac_api.go)
 ### Persistence
 - [[Policy persistence]]
 - [[Supported adapters]]
