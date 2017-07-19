@@ -9,7 +9,7 @@
 - [[Role definition with domains/tenants]]
 ### Persistence
 - [[Policy persistence]]
-- [[Remove dependency on files]]
+- [[Load model from string]]
 ### Maintain
 - [[Logging]]
 - [[Error handling]]
