@@ -9,6 +9,7 @@
 - [[Role definition with domains/tenants]]
 ### Persistence
 - [[Policy persistence]]
+- [[Supported adapters]]
 - [[Load model from string]]
 ### Maintain
 - [[Logging]]
