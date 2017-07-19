@@ -1,5 +1,6 @@
 ## Pages
 
+### [[Get started]]
 ### [[Syntax for models]]
 - [[Request definition]]
 - [[Policy definition]]
