@@ -12,6 +12,7 @@
 - [Management API](https://github.com/casbin/casbin/blob/master/management_api.go)
 - [RBAC API](https://github.com/casbin/casbin/blob/master/rbac_api.go)
 ### Persistence
+- [[Model persistence]]
 - [[Policy persistence]]
 - [[Supported adapters]]
 - [[Load model from string]]

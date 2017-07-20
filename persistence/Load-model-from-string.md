@@ -1,6 +1,4 @@
-This section answers the question: **what if I don't want to reply on files (.conf, .csv)?**
-
-The policy rules can be loaded and saved with various adapters, so it doesn't rely on ``.CSV`` files necessarily. The model can be initialized from code instead of using ``.CONF`` file. Here's an example for the RBAC model:
+The model can be initialized from code instead of using ``.CONF`` file. Here's an example for the RBAC model:
 
 ```go
 // Initialize the model from Go code.
