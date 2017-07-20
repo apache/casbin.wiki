@@ -1,4 +1,4 @@
-The enforcer can be disabled via the ``Enforcer.Enable()`` function. When it's disabled, ``Enforcer.Enforce()`` will always return ``true``. Other operations like adding or removing policy is not affected. Here's an example:
+The enforcer can be disabled via the ``Enforcer.EnableEnforce()`` function. When it's disabled, ``Enforcer.Enforce()`` will always return ``true``. Other operations like adding or removing policy is not affected. Here's an example:
 
 ```go
 e := casbin.NewEnforcer("examples/basic_model.conf", "examples/basic_policy.csv")
@@ -8,13 +8,13 @@ e := casbin.NewEnforcer("examples/basic_model.conf", "examples/basic_policy.csv"
 e.Enforce("non-authorized-user", "data1", "read")
 
 // Disable the enforcer at run-time.
-e.Enable(false)
+e.EnableEnforce(false)
 
 // Will return true for any request.
 e.Enforce("non-authorized-user", "data1", "read")
 
 // Enable the enforcer again.
-e.Enable(true)
+e.EnableEnforce(true)
 
 // Will return false.
 e.Enforce("non-authorized-user", "data1", "read")
