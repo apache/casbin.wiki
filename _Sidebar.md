@@ -15,6 +15,7 @@
 - [[Model persistence]]
 - [[Policy persistence]]
 - [[Supported adapters]]
+- [[How to write an adapter]]
 - [[Load model from string]]
 ### Maintain
 - [[Logging]]

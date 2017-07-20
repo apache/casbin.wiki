@@ -1,16 +1,14 @@
-All adapters should implement the [Adapter](https://github.com/casbin/casbin/blob/master/persist/adapter.go) interface by providing at least two mandatory methods:``LoadPolicy(model model.Model) error`` and ``SavePolicy(model model.Model) error``. The other three functions are optional.
+In Casbin, the policy storage is implemented as an adapter (aka middleware for Casbin). A Casbin user can use an adapter to load policy rules from a storage (aka ``LoadPolicy()``), or save policy rules to it (aka ``SavePolicy()``). To keep light-weight, we don't put adapter code in the main library. All supported adapters can be found in: https://github.com/casbin/casbin/wiki/Supported-adapters
 
-Method | Type | Description
-----|------|----
-LoadPolicy() | mandatory | Load all policy rules from the storage
-SavePolicy() | mandatory | Save all policy rules to the storage
-AddPolicy() | optional | Add a policy rule to the storage
-RemovePolicy() | optional | Remove a policy rule from the storage
-RemoveFilteredPolicy() | optional | Remove policy rules that match the filter from the storage
+There is a feature called ``Auto-Save`` for adapters. When an adapter supports ``Auto-Save``, it means it can support adding a single policy rule to the storage, or removing a single policy rule from the storage. This is unlike ``SavePolicy()``, because the latter will delete all policy rules in the storage and save all policy rules from Casbin enforcer to the storage. So it may suffer performance issue when the number of policy rules is large.
 
-## Who is responsible to create the DB?
+**Note**: The``Auto-Save`` feature is optional. An adapter can choose to implement it or not.
 
-As a convention, the adapter should be able to automatically create a database named ``casbin``  if it doesn't exist and use it for policy storage. Please use the MySQL adapter as a reference implementation: https://github.com/casbin/mysql-adapter
+Here are some things you need to know:
+
+1. If ``casbin.NewEnforcer()`` is called with an explicit or implicit adapter, the policy will be loaded automatically.
+2. You can call ``e.LoadPolicy()`` to reload the policy rules from the storage.
+3. If the adapter does not support the ``Auto-Save`` feature, The policy rules cannot be automatically saved back to the storage when you add or remove policies. You can to call ``SavePolicy()`` manually to save all policy rules.
 
 ## Examples
 
