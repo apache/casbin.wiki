@@ -13,10 +13,10 @@
 - [RBAC API](https://github.com/casbin/casbin/blob/master/rbac_api.go)
 ### Persistence
 - [[Model persistence]]
+    - [[Load model from string]]
 - [[Policy persistence]]
-- [[Supported adapters]]
-- [[How to write an adapter]]
-- [[Load model from string]]
+    - [[Supported adapters]]
+    - [[How to write an adapter]]
 ### Maintain
 - [[Logging]]
 - [[Error handling]]
