@@ -6,7 +6,16 @@ When the adapter supports ``Auto-Save``, you can switch this option via ``Enforc
 
 1. The``Auto-Save`` feature is optional. An adapter can choose to implement it or not.
 2. ``Auto-Save`` only works for a Casbin enforcer when the adapter the enforcer uses supports it.
-3. Currently, [Xorm Adapter](https://github.com/casbin/xorm-adapter) is the only adapter that supports ``Auto-Save``.
+3. Currently, the adapters that support ``Auto-Save`` are:
+
+Adapter with ``Auto-Save`` | Type | Author | Description
+----|------|----|----
+[Xorm Adapter](https://github.com/casbin/xorm-adapter) | ORM | Casbin | MySQL, PostgreSQL, TiDB, SQLite, SQL Server, Oracle are supported by [Xorm](https://github.com/go-xorm/xorm/)
+[Gorm Adapter](https://github.com/casbin/gorm-adapter) | ORM | Casbin | MySQL, PostgreSQL, Sqlite3, SQL Server are supported by [Gorm](https://github.com/jinzhu/gorm/)
+[Beego ORM Adapter](https://github.com/casbin/beego-orm-adapter) | ORM | Casbin | MySQL, PostgreSQL, Sqlite3 are supported by [Beego ORM](https://beego.me/docs/mvc/model/overview.md)
+[MongoDB Adapter](https://github.com/casbin/mongodb-adapter) | NoSQL | Casbin | Persistence for [MongoDB](https://www.mongodb.com)
+[RQLite Adapter](https://github.com/edomosystems/rqlite-adapter) | SQL | [EDOMO Systems](https://github.com/edomosystems) | Persistence for [RQLite](https://github.com/rqlite/rqlite/)
+[RethinkDB Adapter](https://github.com/adityapandey9/rethinkdb-adapter) | NoSQL | [@adityapandey9](https://github.com/adityapandey9) | Persistence for [RethinkDB](https://rethinkdb.com/)
 
 Here's an example about how to use ``Auto-Save``:
 
