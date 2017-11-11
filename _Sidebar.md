@@ -21,4 +21,4 @@
 ### Maintain
 - [[Logging]]
 - [[Error handling]]
-- [[Enable & disable]]
+- [[Enable and disable]]
