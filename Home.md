@@ -1,3 +1,2 @@
-This is the documentation of Casbin.
 
-**Please browse the right side bar for the ``Table of Contents``.**
+This wiki documentation is **deprecated**, please go to our website: https://casbin.org/docs/en/overview
